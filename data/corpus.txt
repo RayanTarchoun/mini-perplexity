@@ -1,0 +1,30 @@
+﻿Node.js est un environnement d'exécution JavaScript côté serveur, créé par Ryan Dahl en 2009. Il a été présenté pour la première fois à la JSConf EU à Berlin. Avant Node.js, JavaScript était principalement utilisé dans les navigateurs web pour rendre les pages interactives.
+
+Node.js utilise le moteur V8 de Google Chrome pour exécuter du JavaScript en dehors du navigateur. V8 est un moteur d'exécution JavaScript open source écrit en C++, qui compile le JavaScript directement en code machine natif au lieu de l'interpréter. Cette approche rend Node.js particulièrement performant.
+
+L'une des particularités de Node.js est son modèle d'entrées/sorties non bloquant et événementiel. Cela le rend particulièrement adapté aux applications I/O-intensives, comme les serveurs web temps réel, les chats, ou les APIs qui doivent gérer de nombreuses connexions simultanées.
+
+npm, le gestionnaire de paquets de Node.js, a été créé par Isaac Schlueter en 2010. Il est devenu le plus grand registre de bibliothèques open source au monde, avec plus de deux millions de paquets disponibles. npm est installé automatiquement avec Node.js.
+
+Express.js est le framework web le plus populaire pour Node.js. Il a été créé par TJ Holowaychuk en 2010. Express fournit une API minimaliste pour construire des serveurs HTTP, gérer le routage et les middlewares. Il est à la base de nombreux autres frameworks comme NestJS ou Koa.
+
+En 2014, après un désaccord sur la gouvernance, plusieurs contributeurs majeurs ont forké Node.js pour créer io.js. Les deux projets ont fusionné en 2015 sous l'égide de la Node.js Foundation, qui est devenue ensuite l'OpenJS Foundation en 2019.
+
+Deno est un autre runtime JavaScript créé par Ryan Dahl en 2018, sept ans après son départ de Node.js. Deno corrige plusieurs erreurs de conception que Dahl regrettait dans Node.js, notamment l'absence de modèle de sécurité par défaut et la gestion compliquée des modules. Deno est écrit en Rust.
+
+Bun est un runtime JavaScript apparu en 2022, créé par Jarred Sumner. Il est écrit en Zig et utilise le moteur JavaScriptCore de WebKit (le moteur de Safari) au lieu de V8. Bun se distingue par sa rapidité d'exécution et son installeur de paquets compatible npm mais beaucoup plus rapide.
+
+ECMAScript est la spécification standardisée du langage JavaScript, maintenue par le comité TC39. La version ES6 (ou ES2015) a introduit des nouveautés majeures comme les classes, les modules, les promesses, les arrow functions, et const/let. Depuis 2015, une nouvelle version est publiée chaque année.
+
+TypeScript est un sur-ensemble typé de JavaScript développé par Microsoft et lancé en 2012. Il ajoute un système de types statiques optionnel à JavaScript et compile vers du JavaScript standard. TypeScript est largement adopté dans l'écosystème Node.js, notamment grâce à des outils comme ts-node ou tsx qui permettent de l'exécuter directement.
+
+Les modules ES (ESM) sont le système de modules officiel de JavaScript, standardisé en 2015. Node.js supporte ESM nativement depuis la version 12. Pour utiliser les imports/exports ES modules dans un projet Node.js, il faut ajouter "type": "module" dans le package.json ou utiliser l'extension .mjs.
+
+Les LLM (Large Language Models) comme GPT-4, Claude ou Mistral sont des modèles de langage entraînés sur d'énormes corpus de texte. Ils peuvent être interrogés via des APIs HTTP qui acceptent des messages structurés en JSON et retournent du texte généré. Ils sont au cœur de la nouvelle génération d'applications IA.
+
+Le RAG (Retrieval Augmented Generation) est une technique qui combine un LLM avec une base de connaissances externe. Au lieu de demander au LLM de tout savoir, on lui fournit dans le contexte les passages pertinents extraits d'une base de documents. Cela améliore la précision et permet de répondre sur des données privées non vues à l'entraînement.
+
+Les embeddings sont des représentations vectorielles de texte : on transforme une phrase en un tableau de nombres (souvent 768 à 4096 dimensions) qui capture son sens. Deux phrases sémantiquement proches ont des vecteurs proches dans cet espace. Mistral propose un modèle d'embedding nommé mistral-embed qui produit des vecteurs de 1024 dimensions.
+
+Pinecone est une base de données vectorielle dans le cloud, fondée en 2019 par Edo Liberty. Elle permet de stocker des millions de vecteurs et de faire des recherches par similarité en quelques millisecondes grâce à des algorithmes d'indexation comme HNSW. Pinecone est très utilisée pour construire des systèmes RAG en production.
+

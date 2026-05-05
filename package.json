@@ -1,0 +1,19 @@
+{
+  "name": "mini-perplexity",
+  "version": "1.0.0",
+  "description": "Agent hybride : multi-outils (calc, weather, search) + RAG (Pinecone) - exo J3 IPSSI",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test:pinecone": "node scripts/test-pinecone.js",
+    "ingest": "node src/rag/ingest.js data/corpus.txt --reset",
+    "test:search": "node scripts/test-search.js",
+    "test:rag": "node scripts/test-rag.js"
+  },
+  "dependencies": {
+    "@pinecone-database/pinecone": "^7.2.0",
+    "dotenv": "^16.4.5",
+    "mathjs": "^13.2.0"
+  }
+}
